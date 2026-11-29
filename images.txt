@@ -46,5 +46,7 @@
 
 #postgres:16-bookworm
 
-redis:8.10
+#redis:8.10
+
+redis:8.10.3-trixie
 
